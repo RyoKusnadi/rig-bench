@@ -120,7 +120,7 @@ limbo forever without anyone noticing.
 ### `/research`
 
 > It kicks in when you ask to research or learn a general topic, like
-> "/research how can I learn German for A1" or "research how crypto works at a high level."
+> "/research how can I learn German for A1" or "research how Kafka works at a high level."
 
 Not everything in this repo is about shipping specs — this one turns a topic you want to
 learn into a durable, sourced learning guide instead of a chat answer that scrolls away.
@@ -238,7 +238,7 @@ For learning something rather than building something, just ask:
 /research how can I learn German for A1
 ```
 ```
-research how crypto works at a high level
+research how Kafka works at a high level
 ```
 
 You get a short summary in chat, and the full cited guide is saved for later —

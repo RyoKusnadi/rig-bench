@@ -1,6 +1,6 @@
 ---
 name: research
-description: Runs web-search-backed research on a user-supplied topic and produces a structured, cited markdown learning guide or explainer, stored in spec.db (research_reports) and viewable in the dashboard's research panel. Use whenever the user asks to research or learn about a general topic — phrases like "/research how can I learn German for A1", "research how crypto works at a high level", "put together a learning guide for X", "give me a researched overview of Y with sources". Does not apply to planning or designing features for this repo (use spec-plan), to questions answerable from the codebase itself without web research, or to retrieving a report that already exists (use `node scripts/spec-db.mjs research list` / `research show`) — see the skill body for the full boundary.
+description: Runs web-search-backed research on a user-supplied topic and produces a structured, cited markdown learning guide or explainer, stored in spec.db (research_reports) and viewable in the dashboard's research panel. Use whenever the user asks to research or learn about a general topic — phrases like "/research how can I learn German for A1", "research how Kafka works at a high level", "put together a learning guide for X", "give me a researched overview of Y with sources". Does not apply to planning or designing features for this repo (use spec-plan), to questions answerable from the codebase itself without web research, or to retrieving a report that already exists (use `node scripts/spec-db.mjs research list` / `research show`) — see the skill body for the full boundary.
 ---
 
 # Research
@@ -25,7 +25,7 @@ of those steps.
 ## Phase 0 — Clarify the topic (only if vague)
 
 If the topic already carries a goal, level, or scope ("learn German **for A1**", "how
-crypto works **at a high level**"), skip this phase entirely — don't interrogate a clear
+Kafka works **at a high level**"), skip this phase entirely — don't interrogate a clear
 request.
 
 If it doesn't ("research programming"), ask **at most 2–3 clarifying questions, batched in
@@ -52,7 +52,7 @@ one.
 **Round 1 — map the landscape.** Run 2–4 broad `WebSearch` queries: the topic roughly
 verbatim, plus variants aimed at authoritative sources (official docs, standards bodies,
 established institutions — e.g. the Goethe-Institut or CEFR for German levels, protocol
-docs for crypto). Skim the result titles/domains before fetching anything: which
+docs for Kafka). Skim the result titles/domains before fetching anything: which
 sub-questions do they cover, and who is actually authoritative here?
 
 **Pick sources laterally, not by rank.** Search ranking rewards SEO, not accuracy —
